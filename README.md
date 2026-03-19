@@ -1,5 +1,4 @@
-# 333
-обучение6
+# Задание
 <!DOCTYPE html>
 <html lang="ru">
 <head>
